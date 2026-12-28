@@ -1,0 +1,99 @@
+Package: org.legacy6.tiksix
+Name: TikSix
+Description: Короткие видео TikTok на русском и английском.
+ Нажми на сердце, чтобы сохранить ролик на телефоне. Свайпай ленту, открывай профили и читай комментарии с ответами. Подборка учитывает просмотры и сохранения на телефоне. Комментарии загружаются только из TikTok. TikTok и его сети доставки видят IP и запросы контента. Вход и публикации не поддерживаются.
+ Нужен MobileSubstrate. Перед установкой удали версию 0.22.0 или более раннюю. Избранное может не перенестись. После установки сделай респринг.
+ Неофициальный клиент для TikTok, никак не связанный с TikTok или ByteDance. Клиент на основе TikTak.
+Maintainer: legacy news repo
+Author: TikSix
+Section: Multimedia
+Depends: firmware (>= 6.0), mobilesubstrate
+Icon: file:///Applications/TikSix.app/TikSix211@2x.png
+Architecture: iphoneos-arm
+Version: 0.23.1-1
+Installed-Size: 2632
+Filename: ./debs/TikSix_0.23.1-1_iphoneos-arm.deb
+Size: 1926312
+MD5sum: e868637b09188c8ec8bfe6e8a3c5c688
+SHA1: c0fc6e110985dec0140f8f4ce4e039772c218623
+SHA256: d862a9a72df2e256d14b03892cbcd59920f6e393b0cc74554447e968d857f15d
+
+Package: local.iarchive.legacy
+Name: iArchive
+Section: Multimedia
+Description: Книги, фильмы и записи из Internet Archive.
+ Ищи материалы в каталоге, читай тексты и смотри доступные снимки сайтов Wayback Machine. Слушай музыку в фоне и переключай треки с экрана блокировки.
+ Для потокового просмотра нужен формат, совместимый с iOS 6.
+ Неофициальный клиент для Internet Archive, никак не связанный с Internet Archive.
+Maintainer: legacy news repo
+Author: iArchive
+Depends: firmware (>= 6.0)
+Architecture: iphoneos-arm
+Version: 0.4.1
+Installed-Size: 2034
+Icon: file:///Applications/iArchive.app/Icon.png
+Filename: ./debs/iArchive_0.4.1_iphoneos-arm.deb
+Size: 1611244
+MD5sum: 90a16ada8c2789089af3df1b18176780
+SHA1: 7c37d28459af78fa76ff61001757748b87ffbcbb
+SHA256: 5ebbb7c1e94efc4722c5a81ab6fbd4294dc1c285d9d545fa47d04391f78a970e
+
+Package: local.habr6.legacy
+Name: Habr6
+Description: Статьи и обсуждения Хабра на небольшом экране.
+ Открывай новые публикации и лучшее за день или неделю. Ищи статьи, меняй размер шрифта и тему чтения, просматривай открытые комментарии.
+ Только чтение. Вход в аккаунт не требуется.
+ Неофициальный клиент для Хабра, никак не связанный с Хабром.
+Maintainer: legacy news repo
+Author: Habr6
+Section: News
+Depends: firmware (>= 6.0)
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 953
+Icon: file:///Applications/Habr6.app/Icon.png
+Filename: ./debs/Habr6_1.0.1_iphoneos-arm.deb
+Size: 576702
+MD5sum: 8456b43b3c5a8304a31050264d4f691f
+SHA1: 0b8182b443e15674f6bd579c937ed61fa7a0ff00
+SHA256: 287e6110154eca74e81b672c6877862a0727381528efdcf2adc617f31c8049dd
+
+Package: local.meteo6.legacy
+Name: Метео 6
+Description: Погода по часам и на неделю для выбранных городов.
+ Листай города свайпом, смотри температуру, ветер и давление. Последний прогноз сохраняется на телефоне. Дождь, снег и вспышки молний можно отключить.
+ Прогноз Open-Meteo, поиск по GeoNames. Для личного некоммерческого использования.
+ Неофициальный клиент для Open-Meteo, никак не связанный с Open-Meteo.
+Maintainer: legacy news repo
+Author: Meteo6
+Section: Weather
+Depends: firmware (>= 6.0)
+Architecture: iphoneos-arm
+Version: 1.1.1
+Installed-Size: 1214
+Icon: file:///Applications/Meteo6.app/Icon.png
+Filename: ./debs/Meteo6_1.1.1_iphoneos-arm.deb
+Size: 754730
+MD5sum: 5e908d8fdf1016d6457c2a1545721dfb
+SHA1: ef77b723c1184ca81884cbe06e31d85805cfdd7b
+SHA256: f7926722dedded1e2307001648dd99207592ebcdbbd0c734409b5f3419232e88
+
+Package: local.controldeck
+Name: ControlDeck
+Description: Быстрые настройки и управление музыкой по свайпу вверх.
+ Проведи вверх от центра нижнего края экрана. В панели можно менять яркость и громкость, переключать треки и управлять системными переключателями. Отдельной иконки на рабочем столе нет.
+ Только iOS 6.x. Нужны MobileSubstrate, Activator 1.8.0+ и Flipswitch 1.0.1+. После установки сделай респринг.
+Maintainer: legacy news repo
+Author: ControlDeck
+Section: Tweaks
+Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate, libactivator (>= 1.8.0), com.a3tweaks.flipswitch (>= 1.0.1)
+Architecture: iphoneos-arm
+Version: 1.0.0-1
+Installed-Size: 653
+Icon: file:///Library/Application%20Support/LegacyNews/ControlDeck.png
+Filename: ./debs/ControlDeck_1.0.0-1_iphoneos-arm.deb
+Size: 606480
+MD5sum: 6f65c61d3ef72f280404e3579cda4840
+SHA1: 01f6fd3d38d3d12dffbb43eca25276f930f1d8b3
+SHA256: 9c0098ac972fb5b0c8af588ee5003e433c4f986fed76b8ed70d35c1466f24780
+

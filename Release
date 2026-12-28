@@ -1,0 +1,21 @@
+Origin: legacy news repo
+Label: legacy news repo
+Suite: stable
+Codename: ios6
+Version: 1.0
+Architectures: iphoneos-arm
+Components: main
+Description: Apps and tweaks for iOS 6
+Date: Mon, 28 Dec 2026 23:38:04 GMT
+MD5Sum:
+ ef0f8efcb1aa9f997dfde4e6a1512999             5874 Packages
+ 8edc0692a6e2263f3fc2a27e77727915             2480 Packages.gz
+ 2001c54be1420e8278865b7b5516560e             2236 Packages.bz2
+SHA1:
+ aa8c67ee75c03362385d5bfc94e46b9ebd9a79d1             5874 Packages
+ 5f17b942e34fc19ade9aac0c042589844799204a             2480 Packages.gz
+ b78db011c95b3eb085cae83b217714b0d9fb0769             2236 Packages.bz2
+SHA256:
+ b2baef542bf8e9356aa2f6f2eff2755ecf47e95ed7db0d86334caf20100e015d             5874 Packages
+ 74afd53d64ab1f20f05f1eef582d2d93b105323f6f562fde42f2acae6c21c1eb             2480 Packages.gz
+ f0f483916378916ddb04301cfb64062d92e0367220b7dca1d5dc21a17868c1dc             2236 Packages.bz2
